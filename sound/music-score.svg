@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 230" width="1000" height="230" role="img" aria-label="The written score: twelve notes from E4 to A5 over six seconds.">
+<rect width="1000" height="230" fill="#080c18"/>
+<line x1="58" y1="179.4" x2="986" y2="179.4" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="138.0" x2="986" y2="138.0" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="121.4" x2="986" y2="121.4" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="113.1" x2="986" y2="113.1" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="96.6" x2="986" y2="96.6" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="80.0" x2="986" y2="80.0" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58" y1="38.6" x2="986" y2="38.6" stroke="#1d2a3f" stroke-width="1"/>
+<line x1="58.0" y1="22" x2="58.0" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="58.0" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">0 s</text>
+<line x1="212.7" y1="22" x2="212.7" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="212.7" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">1 s</text>
+<line x1="367.3" y1="22" x2="367.3" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="367.3" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">2 s</text>
+<line x1="522.0" y1="22" x2="522.0" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="522.0" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">3 s</text>
+<line x1="676.7" y1="22" x2="676.7" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="676.7" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">4 s</text>
+<line x1="831.3" y1="22" x2="831.3" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="831.3" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">5 s</text>
+<line x1="986.0" y1="22" x2="986.0" y2="196" stroke="#16223a" stroke-width="1"/>
+<text x="986.0" y="218" fill="#7f8ea8" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="middle">6 s</text>
+<rect x="58.0" y="130.0" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.96"/>
+<rect x="113.7" y="105.1" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.93"/>
+<rect x="169.4" y="72.0" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="1.00"/>
+<rect x="225.0" y="88.6" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.96"/>
+<rect x="280.7" y="105.1" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.93"/>
+<rect x="336.4" y="113.4" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.91"/>
+<rect x="392.1" y="130.0" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.95"/>
+<rect x="475.6" y="171.4" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.89"/>
+<rect x="531.3" y="130.0" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.94"/>
+<rect x="587.0" y="105.1" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.95"/>
+<rect x="642.6" y="72.0" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="0.98"/>
+<rect x="698.3" y="30.6" width="46.4" height="16" rx="5" fill="#f2b35a" opacity="1.00"/>
+<text x="49" y="183.4" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">E4</text>
+<text x="49" y="142.0" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">A4</text>
+<text x="49" y="125.4" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">B4</text>
+<text x="49" y="117.1" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">C5</text>
+<text x="49" y="100.6" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">D5</text>
+<text x="49" y="84.0" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">E5</text>
+<text x="49" y="42.6" fill="#c9d4e6" font-family="ui-monospace,Menlo,monospace" font-size="12" text-anchor="end">A5</text>
+<text x="58" y="14" fill="#7f8ea8" font-family="ui-sans-serif,system-ui,sans-serif" font-size="12">written — 12 notes, A minor, A4 = 440 Hz, equal temperament</text>
+</svg>
